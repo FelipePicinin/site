@@ -277,7 +277,12 @@ const PACE_ZERO = {
     {
       nome: "Bruna Honorato Studio de Pilates",
       logo: "assets/parceiros/bruna.jpeg",
-      link: ""
+      link: "https://www.instagram.com/unnebrunahonorato/"
+    },
+    {
+      nome: "Bunitus Burguer",
+      link: "https://www.instagram.com/bunitusburger/",
+      logo: "assets/parceiros/bunitus-burguer-mxrh9b710.jpg"
     }
   ],
 };
