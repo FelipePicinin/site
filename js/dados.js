@@ -129,15 +129,16 @@ const PACE_ZERO = {
       imagem: "assets/galeria/Corridas/spt.jpg"
     },
     {
-      nome: "Corrida São Sebastião",
+      nome: "Supermercado São Sebastião",
       data: "2027-01-31",
       hora: "07:30",
       cidade: "Santa Cruz do Rio Pardo - SP",
       distancias: [
-        "6 km"
+        "5 km",
+        "Caminhada"
       ],
-      link: "https://streetracebrasil.com.br/1-corrida-sao-sebastiao-2027",
-      imagem: "assets/galeria/Corridas/sss.jpg"
+      imagem: "assets/galeria/Corridas/sss.jpg",
+      link: "https://docs.google.com/forms/d/e/1FAIpQLSfPtgWfHKFY1UrTvsERgXEb534bbW4oDYXOobDoSP91UsEwjw/viewform"
     },
     {
       nome: "10 Corrida da Floresta",
