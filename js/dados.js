@@ -213,6 +213,48 @@ const PACE_ZERO = {
         "assets/galeria/Irape/4.jpg",
         "assets/galeria/Irape/5.jpg"
       ]
+    },
+    {
+      nome: "Meia Maratona de Barra Bonita",
+      data: "2026-11-01",
+      fotos: [
+        "assets/galeria/meia-maratona-de-barra-bonita/meia-maratona-de-barra-bonita-mxrngl4q0.jpg",
+        "assets/galeria/meia-maratona-de-barra-bonita/meia-maratona-de-barra-bonita-mxrngl5m1.jpg",
+        "assets/galeria/meia-maratona-de-barra-bonita/meia-maratona-de-barra-bonita-mxrngl6g2.jpg"
+      ]
+    },
+    {
+      nome: "Corrida Unesp de Ourinhos",
+      data: "2026-11-08",
+      fotos: [
+        "assets/galeria/corrida-unesp-de-ourinhos/corrida-unesp-de-ourinhos-mxrnhsj20.jpg"
+      ]
+    },
+    {
+      nome: "Corrida Flash Back de Assis",
+      data: "2026-11-14",
+      fotos: [
+        "assets/galeria/corrida-flash-back-de-assis/corrida-flash-back-de-assis-mxrnin4t0.jpg",
+        "assets/galeria/corrida-flash-back-de-assis/corrida-flash-back-de-assis-mxrnin5s1.jpg",
+        "assets/galeria/corrida-flash-back-de-assis/corrida-flash-back-de-assis-mxrnin6s2.jpg",
+        "assets/galeria/corrida-flash-back-de-assis/corrida-flash-back-de-assis-mxrnin7q3.jpg"
+      ]
+    },
+    {
+      nome: "Corrida Noturna de Chavantes",
+      data: "2026-12-05",
+      fotos: [
+        "assets/galeria/corrida-noturna-de-chavantes/corrida-noturna-de-chavantes-mxrnj90i0.jpg",
+        "assets/galeria/corrida-noturna-de-chavantes/corrida-noturna-de-chavantes-mxrnj91j1.jpg"
+      ]
+    },
+    {
+      nome: "Corrida Aniversario de Ourinhos",
+      data: "2026-12-13",
+      fotos: [
+        "assets/galeria/corrida-aniversario-de-ourinhos/corrida-aniversario-de-ourinhos-mxrnjopw0.jpg",
+        "assets/galeria/corrida-aniversario-de-ourinhos/corrida-aniversario-de-ourinhos-mxrnjorl1.jpg"
+      ]
     }
   ],
 
@@ -249,6 +291,22 @@ const PACE_ZERO = {
       corrida: "Corrida de Irapé",
       distancia: "5 km",
       foto: "assets/galeria/Podi/i2.jpg"
+    },
+    {
+      atleta: "Equipe Pace Zero",
+      posicao: 2,
+      corrida: "Corrida Noturna de Chavantes",
+      distancia: "5",
+      foto: "assets/galeria/Podi/equipe-pace-zero-mxrndysy0.jpg",
+      categoria: "2 Maior Equipe"
+    },
+    {
+      atleta: "Equipe Pace Zero",
+      posicao: 5,
+      categoria: "5 Maior Equipe em Assis",
+      corrida: "Flash Back Night Run",
+      distancia: "5",
+      foto: "assets/galeria/Podi/equipe-pace-zero-mxrnl5s20.jpg"
     }
   ],
 
